@@ -1,0 +1,62 @@
+{
+  "ascentium": {
+    "name": "Ascentium Capital",
+    "url": "https://ascentiumcapital.com/finance-solutions/credit-information",
+    "affiliate": false
+  },
+  "center-for-culinary-enterprises": {
+    "name": "Center for Culinary Enterprises",
+    "url": "https://centerforculinaryenterprises.com/food-truck-commissary-philadelphia",
+    "affiliate": false
+  },
+  "clover": {
+    "name": "Clover",
+    "url": "https://www.clover.com/pricing/restaurant",
+    "affiliate": false
+  },
+  "commissary-5280": {
+    "name": "Commissary 5280",
+    "url": "https://commissary5280.com/membership/",
+    "affiliate": false
+  },
+  "crest-capital": {
+    "name": "Crest Capital",
+    "url": "https://www.crestcapital.com/crest-capital-credit-requirements",
+    "affiliate": false
+  },
+  "flip": {
+    "name": "FLIP",
+    "url": "https://www.fliprogram.com/food-truck-insurance/cost",
+    "affiliate": false
+  },
+  "hatch-richmond": {
+    "name": "Hatch Kitchen",
+    "url": "https://www.hatchrichmond.com/kitchenapplication",
+    "affiliate": false
+  },
+  "next": {
+    "name": "ERGO NEXT Insurance",
+    "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+    "affiliate": false
+  },
+  "shopify": {
+    "name": "Shopify",
+    "url": "https://www.shopify.com/pos/pricing",
+    "affiliate": false
+  },
+  "spoton": {
+    "name": "SpotOn",
+    "url": "https://www.spoton.com/pricing/",
+    "affiliate": false
+  },
+  "square": {
+    "name": "Square",
+    "url": "https://squareup.com/us/en/pricing",
+    "affiliate": false
+  },
+  "toast": {
+    "name": "Toast",
+    "url": "https://pos.toasttab.com/pricing",
+    "affiliate": false
+  }
+}
