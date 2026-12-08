@@ -118,7 +118,7 @@ Analytics does not load. In `site.config.mjs`, `analytics.enabled` is `false` an
 
 ## Search Console
 
-No Search Console verification file or meta tag is in this repo. Do not copy a token from another site. When this property has its own token, add the meta tag in `src/layouts/Base.astro` and the HTML file in `public/`, and leave the HTML file out of the sitemap the way a static file in `public/` already is.
+This property's verification file is `public/google366fdbe7e6bb3751.html`. The matching `<meta name="google-site-verification">` tag is in `src/layouts/Base.astro`. Leave that HTML file out of the sitemap the way a static file in `public/` already is. Do not replace the token with one from another site.
 
 ## Contact
 
